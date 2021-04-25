@@ -11,3 +11,9 @@ Una característica de los textos o "páginas _wiki_" es que tienen títulos ún
 Su principal uso, y al que le debe su fama hasta el momento, es la creación de enciclopedias colectivas (tales como __Wikipedia__). También existen otras aplicaciones como la coordinación de informaciones y acciones, o la puesta en común de conocimientos o textos dentro de grupos. La mayor parte de las _wikis_ actuales conservan un historial de cambios que permite recuperar fácilmente cualquier estado anterior y ver qué usuario hizo cada cambio, esto facilita el mantenimiento conjunto y el control de usuarios nocivos.
 
 En __GitHub__ cada repositorio viene equipado con una _wiki_ para alojar documentación del proyecto. Esto permite compartir contenido más extenso, que sirve como documentación adicional al archivo README. La _wiki_ puede editarse directamente en __GitHub__, o los archivos _wiki_ también pueden editarse localmente.
+
+Bibliografía:
+
++ [Wikipedia](https://es.wikipedia.org/wiki/Wiki)
++ [GitHub Docs](https://docs.github.com/es/communities/documenting-your-project-with-wikis/about-wikis)
+
